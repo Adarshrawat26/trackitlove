@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* FullCalendar overrides */
+.fc {
+  font-family: inherit;
+}
+
+.fc-theme-standard td,
+.fc-theme-standard th {
+  border-color: #f3f4f6;
+}
+
+.fc .fc-timegrid-slot {
+  height: 2rem;
+}
+
+.fc .fc-col-header-cell-cushion {
+  font-weight: 600;
+  font-size: 0.8125rem;
+  color: #374151;
+  padding: 0.5rem 0;
+}
+
+.fc .fc-daygrid-day-number,
+.fc .fc-timegrid-axis-cushion {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.fc .fc-event {
+  border-radius: 6px;
+  border: none;
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 1px 4px;
+  cursor: pointer;
+}
+
+.fc .fc-highlight {
+  background-color: rgba(59, 130, 246, 0.1);
+  border-radius: 6px;
+}
+
+.fc .fc-now-indicator-line {
+  border-top-color: #ef4444;
+}
+
+.fc .fc-now-indicator-arrow {
+  border-left-color: #ef4444;
+}
